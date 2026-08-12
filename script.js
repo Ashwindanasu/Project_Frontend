@@ -100,3 +100,80 @@ contactBackBtn.addEventListener("click", function(){
 
     mainPage.style.display = "block"
 })
+
+
+
+// ================= SIGNUP PAGE =================
+
+// Signup button
+let btn2 = document.querySelector(".btn2");
+
+// Signup page
+let signupPage = document.getElementById("signupPage");
+
+btn2.addEventListener("click",function(){
+    mainPage.style.display = "none"
+    signupPage.style.display = "block"
+})
+
+
+// ================= SIGNUP BACK BUTTON =================
+
+let signupBackBtn = document.getElementById("signupBackBtn");
+
+signupBackBtn.addEventListener("click",function(){
+    signupPage.style.display = "none"
+    mainPage.style.display = "block"
+})
+
+
+// ================= SIGNUP FORM =================
+
+let signupForm = document.getElementById("signupForm");
+
+signupForm.addEventListener("submit", function (event) {
+
+    // Prevent page refresh
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmPassword").value;
+
+
+    // Check password
+    if (password !== confirmPassword) {
+
+        signupMessage.textContent = "❌ Passwords do not match";
+        signupMessage.style.color = "red";
+
+        return;
+    }
+
+
+    // Create user object
+    let userData = {
+
+        name: name,
+        email: email,
+        phone: phone,
+        password: password
+
+    };
+
+
+    // Success message
+    signupMessage.textContent = "✅ Signup Successful!";
+    signupMessage.style.color = "green";
+
+
+  
+    signupForm.reset();
+
+
+    console.log("User Data Saved:", userData);
+
+});
+

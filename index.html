@@ -33,7 +33,7 @@
     </div>
     <div class="button">
         <h4 class="btn1">Contacts</h4>
-        <!-- <h4 class="btn2" id="menu">Menu</h4> -->
+        <h4 class="btn2">Signup</h4>
     </div>
     <div class="image">
         <img src="coffee.png" alt="Image">
@@ -212,6 +212,45 @@
         <li class="list">Address : 11/630 Anna Salai, Chennai - 600028</li>
     </ul>
 </div>
+
+
+<!-- Signup Page -->
+<div id="signupPage">
+
+    <h1>Create Your Account</h1>
+
+    <button id="signupBackBtn">← Back</button>
+
+    <div class="signupContainer">
+
+        <form id="signupForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+
+            <button type="submit" id="signupSubmit">Sign Up</button>
+
+            <p id="signupMessage"></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
 
 <script src="script.js"></script>
 

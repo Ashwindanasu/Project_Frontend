@@ -387,6 +387,144 @@ body{
 }
 
 
+/* ================= SIGNUP PAGE ================= */
+
+#signupPage {
+    display: none;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(56, 9, 16);
+    padding-top: 20px;
+}
+
+#signupPage h1 {
+    color: rgb(255, 208, 0);
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+
+/* Back Button */
+
+#signupBackBtn {
+    width: 150px;
+    padding: 10px;
+    background: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+
+    position: absolute;
+    top: 30px;
+    right: 20px;
+}
+
+#signupBackBtn:hover {
+    background: orange;
+}
+
+/* Signup Box */
+
+.signupContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form */
+
+#signupForm {
+    width: 400px;
+    height: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Labels */
+
+#signupForm label {
+    display: block;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Inputs */
+
+#signupForm input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+#signupForm input:focus {
+    border: 2px solid hsl(45, 95%, 50%);
+}
+
+/* Signup Submit Button */
+
+#signupSubmit {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+
+    background: #ffc107;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#signupSubmit:hover {
+    background: orange;
+    transform: scale(1.02);
+}
+
+/* Message */
+
+#signupMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    #signupPage h1 {
+        font-size: 30px;
+        margin-top: 20px;
+    }
+
+    #signupForm {
+        width: 90%;
+    }
+
+    #signupBackBtn {
+        width: 110px;
+        font-size: 15px;
+        top: 15px;
+        right: 15px;
+    }
+}
+
+
+
 /* ------------------------------------------------------- */
 
 
@@ -475,3 +613,4 @@ body{
         right: 15px;
     }
 }
+
