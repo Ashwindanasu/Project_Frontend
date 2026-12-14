@@ -1,5 +1,5 @@
 // Classic Cafe service worker: makes the site installable and work offline.
-const VERSION = 'classic-cafe-v1';
+const VERSION = 'classic-cafe-v2';
 const SHELL = [
   './',
   './index.html',

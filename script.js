@@ -22,7 +22,7 @@ backBtn.addEventListener("click", function(){
 
     aboutPage.style.display = "none";
 
-    mainPage.style.display = "block";
+    mainPage.style.display = "";
 
 });
 
@@ -46,7 +46,7 @@ let menuBackBtn=document.getElementById("menuBackBtn");
 menuBackBtn.addEventListener("click",function(){
 
     menuPage.style.display="none";
-    mainPage.style.display="block";
+    mainPage.style.display = "";
 
 });
 
@@ -72,7 +72,7 @@ offerBackBtn.addEventListener("click",function(){
 
     offersPage.style.display="none";
 
-    mainPage.style.display="block";
+    mainPage.style.display = "";
 
 });
 
@@ -98,7 +98,7 @@ contactBackBtn.addEventListener("click", function(){
 
     contactPage.style.display = "none"
 
-    mainPage.style.display = "block"
+    mainPage.style.display = ""
 })
 
 
@@ -123,7 +123,7 @@ let signupBackBtn = document.getElementById("signupBackBtn");
 
 signupBackBtn.addEventListener("click",function(){
     signupPage.style.display = "none"
-    mainPage.style.display = "block"
+    mainPage.style.display = ""
 })
 
 
