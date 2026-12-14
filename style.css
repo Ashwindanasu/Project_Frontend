@@ -981,3 +981,104 @@ body{
         transition: .1s;
     }
 }
+
+
+/* ================= ABOUT / MENU / OFFERS BUTTONS ================= */
+
+.top ul {
+    gap: 12px;
+}
+
+.top ul li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    padding: 10px 22px;
+    font-size: 17px;
+    font-weight: 600;
+    color: white;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1.5px solid rgba(255, 208, 0, 0.55);
+    border-radius: 30px;
+    cursor: pointer;
+    user-select: none;
+    transition: background .25s, color .25s, transform .25s, box-shadow .25s;
+}
+
+.top ul li i {
+    color: rgb(255, 208, 0);
+    font-size: 16px;
+    transition: color .25s;
+}
+
+.top ul li:hover {
+    background: linear-gradient(135deg, #ffd000, #ff9f00);
+    color: rgb(56, 9, 16);
+    border-color: transparent;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 176, 0, 0.35);
+}
+
+.top ul li:hover i {
+    color: rgb(56, 9, 16);
+}
+
+/* Phone: three app-style tiles with the icon in a round badge */
+@media (max-width: 600px) {
+
+    .top ul {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        padding: 4px 16px 0;
+    }
+
+    .top ul li {
+        flex-direction: column;
+        justify-content: center;
+        gap: 7px;
+        padding: 12px 4px 10px;
+        font-size: 14px;
+        border-radius: 18px;
+        border: 1px solid rgba(255, 208, 0, 0.35);
+        background: linear-gradient(160deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    .top ul li i {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        font-size: 17px;
+        color: rgb(56, 9, 16);
+        background: linear-gradient(135deg, #ffd000, #ff9f00);
+        box-shadow: 0 4px 10px rgba(255, 176, 0, 0.35);
+    }
+
+    .top ul li:hover {
+        transform: none;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+        background: linear-gradient(160deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+        color: white;
+        border: 1px solid rgba(255, 208, 0, 0.35);
+    }
+
+    .top ul li:hover i {
+        color: rgb(56, 9, 16);
+    }
+
+    .top ul li:active {
+        transform: scale(0.95);
+        background: linear-gradient(135deg, #ffd000, #ff9f00);
+        color: rgb(56, 9, 16);
+    }
+
+    .top ul li:active i {
+        background: rgb(56, 9, 16);
+        color: rgb(255, 208, 0);
+    }
+}
